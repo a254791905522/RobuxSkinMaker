@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy — Skin Clothes Maker for Roblox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #06040f;
+            background-image:
+                radial-gradient(ellipse 90% 50% at 50% 0%, rgba(124, 58, 237, 0.28), transparent 50%),
+                linear-gradient(175deg, #050308 0%, #100c22 50%, #080612 100%);
+            color: #b4aed4;
+            line-height: 1.78;
+            min-height: 100vh;
+        }
+
+        .top-strip {
+            height: 5px;
+            background: linear-gradient(90deg, #7c3aed, #00d9ff, #ff6b9d, #ffd93d, #7c3aed);
+            opacity: 0.9;
+        }
+
+        .wrap {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 22px 72px;
+        }
+
+        header {
+            margin-bottom: 36px;
+            padding: 28px 24px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, rgba(30, 22, 58, 0.85) 0%, rgba(12, 10, 32, 0.9) 100%);
+            border: 1px solid rgba(0, 217, 255, 0.2);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        }
+
+        header .tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #00d9ff;
+            margin-bottom: 12px;
+        }
+
+        header h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #f5f3ff;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        header .product {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: #ff8fb8;
+        }
+
+        header .stamp {
+            margin-top: 18px;
+            font-size: 0.82rem;
+            color: #6b6588;
+            font-weight: 600;
+        }
+
+        .lede {
+            font-size: 1rem;
+            color: #c8c2e4;
+            margin-bottom: 40px;
+            padding-left: 14px;
+            border-left: 3px solid #7c3aed;
+        }
+
+        .topic {
+            margin-bottom: 32px;
+        }
+
+        .topic h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #7ee8ff;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .topic h2 .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ff6b9d;
+            flex-shrink: 0;
+        }
+
+        .topic p,
+        .topic li {
+            font-size: 0.95rem;
+        }
+
+        .topic p {
+            margin-bottom: 10px;
+        }
+
+        .topic p:last-child {
+            margin-bottom: 0;
+        }
+
+        .topic strong {
+            color: #eee9ff;
+            font-weight: 700;
+        }
+
+        .pill-list {
+            list-style: none;
+            padding: 0;
+            margin: 14px 0 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pill-list li {
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(0, 217, 255, 0.15);
+            border-radius: 12px;
+            padding: 12px 16px;
+            font-size: 0.92rem;
+        }
+
+        .pill-list li span {
+            display: block;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #ffd93d;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .notice {
+            margin-top: 36px;
+            padding: 20px 22px;
+            border-radius: 16px;
+            background: rgba(124, 58, 237, 0.15);
+            border: 1px solid rgba(255, 107, 157, 0.25);
+            font-size: 0.93rem;
+            color: #c8c2e4;
+        }
+
+        .notice strong {
+            color: #fff;
+        }
+
+        nav {
+            margin-top: 44px;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #7ee8ff;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 14px;
+            border: 1px solid rgba(0, 217, 255, 0.35);
+            background: rgba(30, 22, 58, 0.5);
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover {
+            background: rgba(124, 58, 237, 0.35);
+            color: #fff;
+        }
+
+        @media (max-width: 520px) {
+            header h1 { font-size: 1.45rem; }
+            .wrap { padding: 28px 18px 56px; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-strip" aria-hidden="true"></div>
+
+    <div class="wrap">
+        <header>
+            <span class="tag">Privacy</span>
+            <h1>How this app treats data</h1>
+            <p class="product">Skin Clothes Maker for Roblox</p>
+            <p class="stamp">Document date: April 2026</p>
+        </header>
+
+        <p class="lede">This page describes, in everyday language, how privacy works for this App Store title. Apple’s own <strong>App Privacy</strong> labels on the product listing remain the authoritative record submitted by the developer; store data can change when the app updates.</p>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Tracking &amp; linked data</h2>
+            <p>According to the App Store disclosure for this app, certain categories may be <strong>used to track you</strong> across other companies’ apps and websites. Those categories can include identifiers, usage data, and diagnostics.</p>
+            <p>Separately, data types listed as <strong>linked to your identity</strong> may also include identifiers, usage data, and diagnostics. What “linked” means in practice follows Apple’s definitions on the store.</p>
+        </article>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Data not linked to you</h2>
+            <p>The listing also indicates that some information may be collected but <strong>not linked to your identity</strong>, such as user content and certain identifiers, again as defined in App Privacy.</p>
+        </article>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Your designs &amp; device storage</h2>
+            <p>Editor features may create <strong>user content</strong> (for example saved outfits or layers you build). Depending on app version and settings, that content may live on your device, sync through Apple’s systems if a feature uses iCloud, or be handled according to the behaviours described on the store—always check the latest label after an update.</p>
+        </article>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Advertising &amp; purchases</h2>
+            <p>The app is rated as <strong>containing advertising</strong>. Ad partners, when shown, operate under their own policies; you can use iOS <strong>Privacy &amp; Security</strong> settings to limit tracking where the system allows.</p>
+            <p><strong>In‑app purchases</strong> (for example optional packages shown on the store) are processed through Apple; Apple’s purchase receipts and account rules apply.</p>
+        </article>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Controls on your iPhone or iPad</h2>
+            <ul class="pill-list">
+                <li><span>App Tracking</span>Review or reset tracking permission prompts under Privacy settings.</li>
+                <li><span>Family</span>Use Screen Time and Ask to Buy for younger players where appropriate.</li>
+                <li><span>Updates</span>After installing a new version, re‑check App Privacy on the listing for any label changes.</li>
+            </ul>
+        </article>
+
+        <article class="topic">
+            <h2><span class="dot" aria-hidden="true"></span>Changes to this text</h2>
+            <p>When the app or its store submission changes, this summary may be revised so it stays aligned with what shoppers see on the App Store. The <strong>Document date</strong> in the header reflects the last time this page was refreshed.</p>
+        </article>
+
+        <div class="notice">
+            <strong>No contact block here.</strong> This file is a static overview only. For app‑specific privacy questions or to exercise rights offered in your region, use the tools Apple provides on the App Store product page for this title.
+        </div>
+
+        <nav>
+            <a href="index.html">Back to app overview</a>
+        </nav>
+    </div>
+</body>
+
+</html>
